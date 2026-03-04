@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT POSEIDON | AI Submarine Command System</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="header-left">
+            <div class="logo">
+                POSEIDON <span>AI Submarine Command</span>
+            </div>
+            <div class="status-indicator">
+                <div class="status-dot" id="statusDot"></div>
+                <span id="statusText">INITIALIZING</span>
+            </div>
+        </div>
+        <div class="header-center">
+            <div class="header-stat">
+                <span class="label">Mission Time</span>
+                <span class="value" id="missionTime">T+00:00:00</span>
+            </div>
+            <div class="header-stat">
+                <span class="label">AI Mode</span>
+                <span class="value" id="aiMode">TACTICAL</span>
+            </div>
+            <div class="header-stat">
+                <span class="label">Sim Speed</span>
+                <span class="value" id="simSpeed">1x</span>
+            </div>
+            <div class="header-stat">
+                <span class="label">Contacts</span>
+                <span class="value" id="contactCount">0</span>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="roe-badge roe-heightened" id="roeBadge">ROE: HEIGHTENED</div>
+        </div>
+    </div>
+
+    <!-- Main Layout -->
+    <div class="main-layout">
+        <!-- Left Sidebar -->
+        <div class="left-sidebar">
+            <!-- Submarine Status -->
+            <div class="panel" style="flex: 0 0 auto;">
+                <div class="panel-header">
+                    <span class="panel-title">Own Ship Status</span>
+                </div>
+                <div class="panel-content">
+                    <div class="sub-stats" id="subStats">
+                        <div class="sub-stat">
+                            <div class="label">Depth</div>
+                            <div class="value">---<span class="unit">m</span></div>
+                        </div>
+                        <div class="sub-stat">
+                            <div class="label">Speed</div>
+                            <div class="value">---<span class="unit">kts</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contacts -->
+            <div class="panel" style="flex: 1;">
+                <div class="panel-header">
+                    <span class="panel-title">Sonar Contacts</span>
+                </div>
+                <div class="panel-content" id="contactsList">
+                    <div style="color: var(--text-muted); font-size: 12px; text-align: center; padding: 20px;">
+                        Awaiting sensor data...
+                    </div>
+                </div>
+            </div>
+
+            <!-- Communications -->
+            <div class="panel" style="flex: 0 0 auto;">
+                <div class="panel-header">
+                    <span class="panel-title">Communications</span>
+                </div>
+                <div class="panel-content">
+                    <div class="comms-status" id="commsStatus">
+                        <div class="comms-row">
+                            <span class="label">Mode</span>
+                            <span class="comms-mode comms-silent">SILENT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Center: Tactical Map -->
+        <div class="tactical-map-container">
+            <canvas id="tacticalCanvas"></canvas>
+            <div class="map-overlay">
+                TACTICAL DISPLAY | NAV MODE
+            </div>
+            <div class="map-scale">
+                ├── 10km ──┤
+            </div>
+        </div>
+
+        <!-- Right Sidebar -->
+        <div class="right-sidebar">
+            <!-- AI Decisions -->
+            <div class="panel" style="flex: 1;">
+                <div class="panel-header">
+                    <span class="panel-title">AI Decisions</span>
+                </div>
+                <div class="panel-content" id="decisionsList">
+                    <div style="color: var(--text-muted); font-size: 12px; text-align: center; padding: 20px;">
+                        AI brain initializing...
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event Log -->
+            <div class="panel" style="flex: 0 0 250px;">
+                <div class="panel-header">
+                    <span class="panel-title">Event Log</span>
+                </div>
+                <div class="panel-content" id="eventLog">
+                    <div style="color: var(--text-muted); font-size: 12px; text-align: center; padding: 20px;">
+                        No events recorded
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <span>PROJECT POSEIDON v1.0 | Classification: DEMONSTRATION</span>
+        <span id="bottomStatus">System Ready</span>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
