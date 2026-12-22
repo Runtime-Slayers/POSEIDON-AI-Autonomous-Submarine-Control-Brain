@@ -1,5 +1,25 @@
 # Poseidon Ai Autonomous Submarine Control Brain
 
+<!-- STANDARDS_BADGES_START -->
+[![CI](https://github.com/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain/actions/workflows/ci.yml/badge.svg)](https://github.com/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain/actions/workflows/codeql.yml/badge.svg)](https://github.com/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain/actions/workflows/codeql.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain)
+[![fair-software.eu (2/5)](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8B%20%20%E2%97%8B%20%20%E2%97%8F%20%20%E2%97%8B-orange)](https://fair-software.eu)
+[![REUSE status](https://api.reuse.software/badge/github.com/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain)](https://api.reuse.software/info/github.com/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain)
+[![codecov](https://codecov.io/gh/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain/graph/badge.svg)](https://codecov.io/gh/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain/blob/main/kaggle_poseidon_training.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Runtime-Slayers/POSEIDON-AI-Autonomous-Submarine-Control-Brain/HEAD)
+<!-- ZENODO_DOI_BADGE -->
+<!-- SWHID_BADGE -->
+<!-- RRID_BADGE -->
+<!-- BIOTOOLS_BADGE -->
+<!-- OSF_BADGE -->
+<!-- OPENSSF_BEST_PRACTICES_BADGE -->
+<!-- READTHEDOCS_BADGE -->
+<!-- PREPRINT_OR_JOSS_BADGE -->
+<!-- STANDARDS_BADGES_END -->
+
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 ![Poseidon](https://img.shields.io/badge/Domain-Poseidon-blue)
 
